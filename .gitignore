@@ -1,0 +1,6 @@
+config.json
+dm_failed_*.txt
+dm_success_*.txt
+__pycache__/
+*.pyc
+.env
